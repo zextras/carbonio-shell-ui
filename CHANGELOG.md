@@ -1,3 +1,9 @@
+## [15.5.18](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.17...v15.5.18) (2026-11-30)
+
+### Other changes
+
+* **deps:** lock file maintenance ([#983](https://github.com/zextras/carbonio-shell-ui/issues/983)) ([ec5b146](https://github.com/zextras/carbonio-shell-ui/commit/ec5b14653ed0d388fd69f34faa89204dbeac79a0))
+
 ## [15.5.17](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.16...v15.5.17) (2026-11-26)
 
 ### Other changes

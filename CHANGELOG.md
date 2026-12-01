@@ -1,3 +1,9 @@
+## [15.5.20](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.19...v15.5.20) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update @zextras/carbonio-design-system to 12.4.0 ([#984](https://github.com/zextras/carbonio-shell-ui/issues/984)) ([cc233a0](https://github.com/zextras/carbonio-shell-ui/commit/cc233a085c79ea81b305713811d41e17469ee891))
+
 ## [15.5.19](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.18...v15.5.19) (2026-12-01)
 
 ### Other changes

@@ -1,3 +1,9 @@
+## [15.5.19](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.18...v15.5.19) (2026-12-01)
+
+### Other changes
+
+* **deps:** update devdependencies (weekly) ([#982](https://github.com/zextras/carbonio-shell-ui/issues/982)) ([62e0a9c](https://github.com/zextras/carbonio-shell-ui/commit/62e0a9cfcdc2713b350257b4ebef95b60f4832c0))
+
 ## [15.5.18](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.17...v15.5.18) (2026-11-30)
 
 ### Other changes

@@ -641,7 +641,7 @@ describe('out of office time period section', () => {
 			</>
 		);
 
-		const newDateTime = faker.date.past();
+		const newDateTime = subDays(fromDate, 1);
 		const inputToChange = screen.getByRole('textbox', { name: /start date/i });
 		await user.clear(inputToChange);
 		await user.type(inputToChange, format(newDateTime, 'P'), { skipClick: true });
@@ -767,7 +767,7 @@ describe('out of office time period section', () => {
 			</>
 		);
 
-		const newDateTime = faker.date.future();
+		const newDateTime = addDays(untilDate, 1);
 		const inputToChange = screen.getByRole('textbox', { name: /end date/i });
 		await user.clear(inputToChange);
 		await user.type(inputToChange, format(newDateTime, 'P'), { skipClick: true });

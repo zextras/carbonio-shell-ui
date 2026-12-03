@@ -26,7 +26,7 @@
 	},
 	"packageManager": "pnpm@10.32.1",
 	"engines": {
-		"node": "v22",
+		"node": "24",
 		"pnpm": ">=10"
 	},
 	"scripts": {
@@ -90,9 +90,9 @@
 		"@testing-library/jest-dom": "7.0.1",
 		"@testing-library/react": "16.3.3",
 		"@testing-library/user-event": "14.6.13",
-		"@tsconfig/node22": "22.0.7",
+		"@tsconfig/node24": "24.0.6",
 		"@types/lodash": "4.17.28",
-		"@types/node": "22.20.7",
+		"@types/node": "24.19.4",
 		"@types/react": "18.3.32",
 		"@types/react-dom": "18.3.7",
 		"@types/webpack-env": "1.18.8",

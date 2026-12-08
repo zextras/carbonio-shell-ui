@@ -1,3 +1,9 @@
+## [15.5.22](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.21...v15.5.22) (2026-12-08)
+
+### Other changes
+
+* **deps:** update dependency zextras/jenkins-lib-common to v5.6.5 ([#989](https://github.com/zextras/carbonio-shell-ui/issues/989)) ([9026fea](https://github.com/zextras/carbonio-shell-ui/commit/9026fea34fb412ded5edd19f136aae8c73e8ef4a))
+
 ## [15.5.21](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.20...v15.5.21) (2026-12-07)
 
 ### Other changes

@@ -1,3 +1,9 @@
+## [15.5.24](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.23...v15.5.24) (2026-12-14)
+
+### Other changes
+
+* require Node 24 for development and CI ([#986](https://github.com/zextras/carbonio-shell-ui/issues/986)) ([6cc42af](https://github.com/zextras/carbonio-shell-ui/commit/6cc42af9dcf50650c5786e5218abc34fa752ae72))
+
 ## [15.5.23](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.22...v15.5.23) (2026-12-09)
 
 ### Other changes

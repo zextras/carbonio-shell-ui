@@ -1,3 +1,21 @@
+## [15.5.23](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.22...v15.5.23) (2026-12-09)
+
+### Other changes
+
+* **deps:** lock file maintenance ([#988](https://github.com/zextras/carbonio-shell-ui/issues/988)) ([d89f01f](https://github.com/zextras/carbonio-shell-ui/commit/d89f01f79b1e52d2a3b8328e0e4338158776017a))
+
+## [15.5.22](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.21...v15.5.22) (2026-12-08)
+
+### Other changes
+
+* **deps:** update dependency zextras/jenkins-lib-common to v5.6.5 ([#989](https://github.com/zextras/carbonio-shell-ui/issues/989)) ([9026fea](https://github.com/zextras/carbonio-shell-ui/commit/9026fea34fb412ded5edd19f136aae8c73e8ef4a))
+
+## [15.5.21](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.20...v15.5.21) (2026-12-07)
+
+### Other changes
+
+* **deps:** update devdependencies (weekly) ([#987](https://github.com/zextras/carbonio-shell-ui/issues/987)) ([7cb4ac9](https://github.com/zextras/carbonio-shell-ui/commit/7cb4ac9ae2908818dbea68447afa54e475389142))
+
 ## [15.5.20](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.19...v15.5.20) (2026-12-01)
 
 ### Bug Fixes

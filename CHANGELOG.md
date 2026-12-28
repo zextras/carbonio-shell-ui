@@ -1,3 +1,9 @@
+## [15.5.34](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.33...v15.5.34) (2026-12-28)
+
+### Other changes
+
+* **deps:** update dependency @zextras/carbonio-ui-configs to v3.0.35 ([#1005](https://github.com/zextras/carbonio-shell-ui/issues/1005)) ([68b6f47](https://github.com/zextras/carbonio-shell-ui/commit/68b6f47403c17266ece41f9633bbd5cfb1c0ab78))
+
 ## [15.5.33](https://github.com/zextras/carbonio-shell-ui/compare/v15.5.32...v15.5.33) (2026-12-28)
 
 ### Other changes

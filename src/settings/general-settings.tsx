@@ -269,14 +269,16 @@ const GeneralSettings = (): React.JSX.Element => {
 					invalidOption={invalidOption}
 				/>
 
-				<OutOfOfficeSettings
-					settings={userSettings}
-					addMod={addMod}
-					removeMod={removeMod}
-					resetRef={outOfOfficeSettingsSectionRef}
-					setOutOfOfficeError={setOutOfOfficeError}
-					outOfOfficeError={outOfOfficeError}
-				/>
+				{userSettings.attrs.zimbraFeatureOutOfOfficeReplyEnabled !== 'FALSE' && (
+					<OutOfOfficeSettings
+						settings={userSettings}
+						addMod={addMod}
+						removeMod={removeMod}
+						resetRef={outOfOfficeSettingsSectionRef}
+						setOutOfOfficeError={setOutOfOfficeError}
+						outOfOfficeError={outOfOfficeError}
+					/>
+				)}
 				<SearchSettings
 					settings={userSettings}
 					addMod={addMod}

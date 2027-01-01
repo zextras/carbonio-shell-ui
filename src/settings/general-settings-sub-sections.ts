@@ -6,8 +6,10 @@
 import { useMemo } from 'react';
 
 import type { TFunction } from 'i18next';
+import { compact } from 'lodash';
 import { useTranslation } from 'react-i18next';
 
+import { useUserSettings } from '../store/account';
 import { useIsCarbonioCE } from '../store/login/hooks';
 import type { SettingsSubSection } from '../types/apps';
 
@@ -35,12 +37,15 @@ export const privacySubSection = (t: TFunction): SettingsSubSection => ({
 export const useSettingsSubSections = (): SettingsSubSection[] => {
 	const [t] = useTranslation();
 	const isCarbonioCE = useIsCarbonioCE();
+	const userSettings = useUserSettings();
 
 	return useMemo(() => {
 		const subSections = [
 			appearanceSubSection(t),
 			languageSubSection(t),
-			outOfOfficeSubSection(t),
+			userSettings.attrs.zimbraFeatureOutOfOfficeReplyEnabled !== 'FALSE'
+				? outOfOfficeSubSection(t)
+				: undefined,
 			searchPrefsSubSection(t)
 		];
 
@@ -48,6 +53,6 @@ export const useSettingsSubSections = (): SettingsSubSection[] => {
 			subSections.push(privacySubSection(t));
 		}
 
-		return subSections;
-	}, [isCarbonioCE, t]);
+		return compact(subSections);
+	}, [isCarbonioCE, t, userSettings.attrs.zimbraFeatureOutOfOfficeReplyEnabled]);
 };
